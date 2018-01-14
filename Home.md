@@ -5,6 +5,9 @@ below picture shows how WIImote receiver and 3-point IR led work
 ![](https://github.com/cpuwolf/tracker-wii-pt/blob/v2.3.9/doc/wiimote_how.jpg)
 
 # How to fix WIImote with your monitor
+
+I have to make a rack to stick WIImote with monitor.
+
 ## solution 1
 ![](https://github.com/cpuwolf/tracker-wii-pt/blob/v2.3.9/doc/wiimote_rack1.jpg)
 ## solution 2
