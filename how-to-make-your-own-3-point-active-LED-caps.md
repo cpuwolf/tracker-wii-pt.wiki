@@ -3,7 +3,7 @@ useful link
 http://www.free-track.net/english/hardware/point_model_gallery.php#Three_point_active_LED_caps
 
 
-IR LED buy SFH485P
+IR LED SFH485P
 
 datasheet
 
