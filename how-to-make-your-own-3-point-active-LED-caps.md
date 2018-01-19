@@ -5,8 +5,8 @@ http://www.free-track.net/english/hardware/point_model_gallery.php#Three_point_a
 
 IR LED SFH485P
 
-forward current 100mA
-forward voltage 1.5v
+* forward current 100mA
+* forward voltage 1.5v
 
 datasheet
 
