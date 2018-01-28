@@ -2,6 +2,14 @@
 
 http://www.free-track.net/english/hardware/point_model_gallery.php#Three_point_active_LED_caps
 
+# IR LED TSAL6100
+Vishay Semiconductor part TSAL6100 
+Digikey part 751-1203-ND 
+wavelength = 940 nm
+forward voltage = 1.35 V
+DC forward current = 100 mA
+viewing angle = 20 degrees
+
 
 # IR LED SFH485P
 
